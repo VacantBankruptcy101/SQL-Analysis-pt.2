@@ -1,0 +1,11 @@
+InvoiceId,InvoiceDate,BillingCity,BillingState,BillingCountry,Total
+1,2009-01-01,Stuttgart,,Germany,1.98
+2,2009-01-02,Oslo,,Norway,3.96
+3,2009-01-03,Brussels,,Belgium,5.94
+4,2009-01-06,Edmonton,AB,Canada,8.91
+5,2009-01-11,Boston,MA,USA,13.86
+6,2009-01-19,Frankfurt,,Germany,0.99
+7,2009-02-01,Berlin,,Germany,1.98
+8,2009-02-01,Paris,,France,1.98
+9,2009-02-02,Bordeaux,,France,3.96
+10,2009-02-03,Dublin,Dublin,Ireland,5.94

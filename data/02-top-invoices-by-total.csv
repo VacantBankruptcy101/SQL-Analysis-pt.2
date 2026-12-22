@@ -1,0 +1,7 @@
+InvoiceId,InvoiceDate,BillingCity,BillingState,BillingCountry,Total
+413,2011-11-01,,,,1000.86
+404,2013-11-13,Prague,,Czech Republic,25.86
+299,2012-08-05,Fort Worth,TX,USA,23.86
+96,2010-02-18,Budapest,,Hungary,21.86
+194,2011-04-28,Dublin,Dublin,Ireland,21.86
+89,2010-01-18,Vienna,,Austria,18.86
